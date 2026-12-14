@@ -123,3 +123,4 @@ Each component has a `<name>.mdx` file. Rules:
 | `Menubar` | `src/menubar/index.tsx` | Compound: Root wraps Base UI Menubar; Menu/Trigger/Portal/Positioner/Popup/Item/Separator/GroupLabel delegate to @base-ui/react/menu |
 | `VirtualList` | `src/virtual-list/index.tsx` | Virtualized list via @tanstack/react-virtual + ScrollArea; props: items, itemHeight, renderItem, height, overscan |
 | `FileUpload` | `src/file-upload/index.tsx` | Compound: Root/Dropzone/FileList — drag & drop + click-to-select with image thumbnail preview; props: multiple, accept, maxSize, onChange, disabled |
+| `Textarea` | `src/textarea/index.tsx` | Multi-line text input; mirrors Input tokens (border, radius, focus ring, disabled); `rows` prop controls initial height |

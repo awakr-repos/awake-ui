@@ -38,6 +38,7 @@ const components = [
   { name: 'Toast', path: 'toast' },
   { name: 'Toggle', path: 'toggle' },
   { name: 'Tooltip', path: 'tooltip' },
+  { name: 'Textarea', path: 'textarea' },
   { name: 'Virtual List', path: 'virtual-list' },
   { name: 'Week Strip', path: 'week-strip' },
 ]

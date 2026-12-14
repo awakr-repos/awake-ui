@@ -791,6 +791,21 @@ Sizes: `sm` | `md` (default) | `lg`.
 
 ---
 
+### Textarea
+
+```tsx
+import { Textarea } from '@awakr/awake-ui/textarea';
+
+<Textarea placeholder="Enter your message…" />
+<Textarea rows={6} placeholder="Taller textarea" />
+<Textarea disabled placeholder="Disabled" />
+<Textarea defaultValue="Pre-filled content." />
+```
+
+Use with `Field` for accessible labels and error messages.
+
+---
+
 ### Menu
 
 ```tsx

@@ -41,6 +41,7 @@ import { NavigationMenuPage } from './pages/components/NavigationMenuPage'
 import { MenubarPage } from './pages/components/MenubarPage'
 import { FileUploadPage } from './pages/components/FileUploadPage'
 import { VirtualListPage } from './pages/components/VirtualListPage'
+import { TextareaPage } from './pages/components/TextareaPage'
 
 export default function App() {
   return (
@@ -91,6 +92,7 @@ export default function App() {
           <Route path="/docs/components/menubar" element={<MenubarPage />} />
           <Route path="/docs/components/file-upload" element={<FileUploadPage />} />
           <Route path="/docs/components/virtual-list" element={<VirtualListPage />} />
+          <Route path="/docs/components/textarea" element={<TextareaPage />} />
           {/* fallback */}
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>

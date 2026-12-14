@@ -36,6 +36,7 @@ import { Menu } from 'awake-ui/menu';
 import { ContextMenu } from 'awake-ui/context-menu';
 import { NavigationMenu } from 'awake-ui/navigation-menu';
 import { Menubar } from 'awake-ui/menubar';
+import { Textarea } from 'awake-ui/textarea';
 import { useState } from 'react';
 import './App.css';
 
@@ -614,6 +615,15 @@ function App() {
           <Input type="password" placeholder="Password" />
           <Input size="sm" placeholder="Small" />
           <Input size="lg" placeholder="Large" />
+        </div>
+      </Section>
+
+      {/* ── Textarea ── */}
+      <Section title="Textarea">
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 12, minWidth: 280 }}>
+          <Textarea placeholder="Default textarea" />
+          <Textarea placeholder="Disabled textarea" disabled />
+          <Textarea defaultValue="Pre-filled content." rows={5} />
         </div>
       </Section>
 

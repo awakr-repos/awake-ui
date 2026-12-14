@@ -41,6 +41,7 @@ export default defineConfig({
     menubar: 'src/menubar/index.tsx',
     'virtual-list': 'src/virtual-list/index.tsx',
     'file-upload': 'src/file-upload/index.tsx',
+    textarea: 'src/textarea/index.tsx',
   },
   format: ['cjs', 'esm'],
   dts: true,

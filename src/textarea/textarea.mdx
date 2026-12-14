@@ -1,0 +1,33 @@
+import { Canvas, Controls, ArgTypes } from '@storybook/addon-docs/blocks';
+import * as Stories from './textarea.stories';
+
+# Textarea
+
+A styled multi-line text input that integrates with [Field](/?path=/docs/components-field--docs) for labels and validation.
+
+```tsx
+import { Textarea } from '@awakr/awake-ui/textarea';
+```
+
+## Default
+
+<Canvas of={Stories.Default} />
+<Controls of={Stories.Default} />
+
+## Filled
+
+<Canvas of={Stories.Filled} />
+
+## Disabled
+
+<Canvas of={Stories.Disabled} />
+
+## With Rows
+
+Control the initial visible height with the `rows` prop.
+
+<Canvas of={Stories.WithRows} />
+
+## Props
+
+<ArgTypes of={Stories} />
