@@ -1075,6 +1075,17 @@ To support `prefers-color-scheme` instead, add this to your own CSS:
 
 ---
 
+## Figma MCP
+
+This project uses the [Figma MCP server](https://developers.figma.com/docs/figma-mcp-server/) to
+move components between code and design — capturing Storybook stories into Figma and
+reading Figma components back into the codebase.
+
+See **[docs/figma-mcp.md](https://github.com/awakr-repos/awake-ui/blob/main/docs/figma-mcp.md)**
+for the full workflow, example requests used, files generated, and known limitations.
+
+---
+
 ## License
 
 MIT
